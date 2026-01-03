@@ -1,0 +1,9 @@
+setup.py
+mkdocs_plugin_selectivecopy.egg-info/PKG-INFO
+mkdocs_plugin_selectivecopy.egg-info/SOURCES.txt
+mkdocs_plugin_selectivecopy.egg-info/dependency_links.txt
+mkdocs_plugin_selectivecopy.egg-info/entry_points.txt
+mkdocs_plugin_selectivecopy.egg-info/requires.txt
+mkdocs_plugin_selectivecopy.egg-info/top_level.txt
+plugin_selectivecopy/plugin.py
+plugin_selectivecopy/plugin_backup_working.py
